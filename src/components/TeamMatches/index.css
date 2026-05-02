@@ -1,0 +1,41 @@
+/* Write your CSS here */
+.bg-container-ipl {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  min-height: 100vh;
+  min-width: 100vw;
+}
+.team-match-main-conytainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+ul {
+  list-style-type: none;
+}
+.matchCard-Container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  min-width: 80vw;
+  justify-content: center;
+  align-items: center;
+}
+.latest-matches {
+  color: white;
+}
+.latest-Container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  min-width: 80vw;
+  justify-content: center;
+  align-items: center;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 20px;
+  background-color: black;
+  color: white;
+}

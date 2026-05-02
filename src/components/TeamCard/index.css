@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.iplteamCard {
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 20px;
+  background-color: #4f5db0;
+  color: white;
+  display: flex;
+  padding: 10px;
+  margin: 10px;
+  min-width: 20vw;
+  min-height: 15vh;
+}
+.iplteamCardimg {
+  width: 5vw;
+}
